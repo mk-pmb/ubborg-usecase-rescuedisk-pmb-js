@@ -3,5 +3,6 @@
 export default async (bun) => {
   bun.needs('debPkg', [
     'pigz',   // Parallel Implementation of GZip, using multiple CPU cores
+    'zstd',
   ]);
 };

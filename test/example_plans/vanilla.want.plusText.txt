@@ -1275,6 +1275,11 @@
             = policy: {"conflict": "flinch", "incompatible": "flinch", "tryPreserveOldConfig": true}
             = state: "installed"
             - debPkg[pigz]
+          + debPkg[zstd]
+            = defer: true
+            = policy: {"conflict": "flinch", "incompatible": "flinch", "tryPreserveOldConfig": true}
+            = state: "installed"
+            - debPkg[zstd]
           - bundle[…fileCompression]
         + bundle[…fileEncodings]
           + debPkg[file]
